@@ -12,7 +12,7 @@ import { clamp, rnd, pick, damp, sm } from './u.js';
 import { sfx, say, ambience, unlock, setMuted, setVoice, setSilent } from './audio.js';
 import * as SV from './save.js';
 
-export const VERSION = 'v1.0.1';
+export const VERSION = 'v1.0.2';
 const V3 = THREE.Vector3;
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const Q = new URLSearchParams(location.search);

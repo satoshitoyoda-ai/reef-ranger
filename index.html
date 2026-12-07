@@ -316,5 +316,10 @@
 <div id="rotate"><div><div class="dev"></div><b>Turn the iPad sideways</b><small>Pip needs a wide ocean to swim in!</small></div></div>
 
 <script type="module" src="js/game.js"></script>
+<!-- pikomori-home -->
+<a id="pk-home" href="/" aria-label="Pikomori home / ピコモリのホームへ" title="Pikomori"><span>🏠</span><b>ホーム / Home?</b></a>
+<style>#pk-home{position:fixed;top:max(8px,env(safe-area-inset-top));left:max(8px,env(safe-area-inset-left));z-index:2147483647;height:40px;min-width:40px;box-sizing:border-box;padding:0 9px;border-radius:20px;background:rgba(255,255,255,.82);box-shadow:0 1px 4px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;gap:6px;font:700 15px/1 system-ui,-apple-system,"Hiragino Sans",sans-serif;color:#2f5d3a;text-decoration:none;opacity:.8;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;-webkit-user-select:none}#pk-home span{font-size:21px}#pk-home b{display:none;font-weight:700}#pk-home.on{opacity:1;background:#fff;box-shadow:0 0 0 3px #2f5d3a}#pk-home.on b{display:inline}@media print{#pk-home{display:none}}</style>
+<script>(function(){var a=document.getElementById("pk-home"),t=0,armed=0,skip=0;if(!a)return;function go(e){e.preventDefault();e.stopPropagation();if(e.type=="click"&&skip){skip=0;return}if(e.type=="pointerup")skip=1;var n=Date.now();if(a.classList.contains("on")){if(n-armed>250)location.href=a.href;return}armed=n;a.classList.add("on");clearTimeout(t);t=setTimeout(function(){a.classList.remove("on")},3000)}function stop(e){e.stopPropagation()}["pointerdown","touchstart","mousedown"].forEach(function(k){a.addEventListener(k,stop,{passive:true})});a.addEventListener("pointerup",go);a.addEventListener("click",go);var q=document.querySelector("#title");function vis(){a.style.display=(q&&q.getClientRects().length)?"flex":"none"}vis();setInterval(vis,500);})();</script>
+<!-- /pikomori-home -->
 </body>
 </html>
